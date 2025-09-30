@@ -1,0 +1,10 @@
+// Brute Force Method: 
+2798 2799 2
+
+Execution Time: 530632 microseconds.
+
+
+// Recursive Method: 
+2798 2799 2
+
+Execution Time: 4194 microseconds.
