@@ -61,7 +61,7 @@
 
 ## Algorithm description:
 
-    The divide and conquer method will sort the x coordinates of all the pairs of coords and split the array that holds them all at the medians. Then it will find the minimum Euclidean distance of 2 pairs of coordinates on both the left and right side. Then it compares the minimum of those two with the radius of the median using the minimum / 2 that we found. This is done recursively through both sides until the minimum is found. 
+    The divide and conquer method will sort the x coordinates of all the pairs of coords and split the array that holds them all at the medians. Then it will find the minimum Euclidean distance of 2 pairs of coordinates on both the left and right side. Then sorting the coordinates using the y coord we can use the minimum / 2, to see if there are any 2 pairs of coordinates on each side of the median that may be smaller than our current min distance. This is done recursively through both sides until the minimum is found. 
 
     Time Complexity: O(n log n)
 
