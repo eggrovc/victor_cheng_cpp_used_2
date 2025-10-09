@@ -7,7 +7,7 @@ int main(int argc, char* argv[]) {
     Proj2 dnc;
     if (argc > 2) {
 
-        dnc.fileExecute(argv[2]);
+        dnc.fileExecute(argv[1]);
 
     } else {
         dnc.selfLoad();
@@ -16,10 +16,11 @@ int main(int argc, char* argv[]) {
 
 
     ofstream outFile;
+
     outFile.open(argv[1]);
     // outFile.open(argv[2]);
 
-    //dnc.printCoords();
+    // dnc.printCoords();
 
     auto start = chrono::high_resolution_clock::now();
 

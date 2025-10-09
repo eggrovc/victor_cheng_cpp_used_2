@@ -9,7 +9,8 @@
     "utility": "cpp",
     "ostream": "cpp",
     "iostream": "cpp",
-    "limits": "cpp"
+    "limits": "cpp",
+    "chrono": "cpp"
   },
   "C_Cpp.intelliSenseCacheSize": 0,
   "C_Cpp.intelliSenseMemoryLimit": 256,

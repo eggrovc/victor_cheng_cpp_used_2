@@ -15,7 +15,7 @@ OBJ = $(SRC:.cpp=.o)
 # Default rule
 all: $(TARGET)
 
-# INPUT ?= input.txt
+INPUT ?= input.txt
 OUTPUT ?= output.txt
 
 # Compile the main executable
@@ -32,5 +32,5 @@ clean:
 
 # Run the program
 run: $(TARGET)
-# ./$(TARGET) $(INPUT) $(OUTPUT)
+# 	./$(TARGET) $(INPUT) $(OUTPUT)
 	./$(TARGET) $(OUTPUT)

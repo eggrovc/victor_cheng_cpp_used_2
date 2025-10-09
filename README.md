@@ -48,7 +48,7 @@
 
         Execution Time: 588929 microseconds.
 
-    Options 2-3:
+    Options 3-4:
         2814 2815 2
 
         Execution Time: 525774 microseconds.
@@ -60,8 +60,9 @@
 # Divide and Conquer Method
 
 ## Algorithm description:
+    The divide and conquer method will put all my pairs of coordinates in a vector and sort them by their x values in O(nlogn) then recursively find the two smallest distances that are on each side of the median line or half my vector. Which will have a recurrence time complexity of T(n) = 2T(n/2) because it splits the problems into halves and solves both sides. Then it will try to find if there is any distance that is smaller than my current smallest that cross each other through the median line. 
 
-    The divide and conquer method will sort the x coordinates of all the pairs of coords and split the array that holds them all at the medians. Then it will find the minimum Euclidean distance of 2 pairs of coordinates on both the left and right side. Then sorting the coordinates using the y coord we can use the minimum / 2, to see if there are any 2 pairs of coordinates on each side of the median that may be smaller than our current min distance. This is done recursively through both sides until the minimum is found. 
+    It will find the coordinates on both sides of the median line that are no larger than the smallest current distance on both sides and put them in another vector. This is done in O(n). This new vector will be sorted by their y value coordinates instead this time, also in O(nlogn). Then it basically looks through the new vector to see if there are any pairs of coords with smaller distances that my current one, and only if they cross the median line and within distance of my current smallest distance which is done in O(n), and if a new smallest distance is found it just returns and prints that. 
 
     Time Complexity: O(n log n)
 
@@ -101,7 +102,7 @@
 
         Execution Time: 4685 microseconds.
 
-    Options 2-3:
+    Options 3-4:
         2814 2815 2
 
         Execution Time: 4521 microseconds.
